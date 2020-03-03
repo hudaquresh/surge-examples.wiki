@@ -8,3 +8,6 @@ I'm writing some stuff, just to say I did.
 - write about load_synthetic_storm
 - have a generic ensemble file with made up storm for other to use 
 - write about the generic and how to adjust it
+
+# TODO 
+- potentially include a folder that has load_synthetic_storm script, get_gauges, and return period scripts. Generalize it. 
